@@ -1,5 +1,8 @@
 <template>
     <view :class="theme_view">
+        <!-- 3D圆球组件 -->
+        <component-three-sphere></component-three-sphere>
+
         <!-- 顶部内容 -->
         <view class="top-content">
             <!-- 内容 -->
@@ -172,6 +175,7 @@
     import componentBadge from '@/components/badge/badge';
     import componentCopyright from '@/components/copyright/copyright';
     import componentOnlineService from '@/components/online-service/online-service';
+    import componentThreeSphere from '@/components/three-sphere/three-sphere';
 
     var common_static_url = app.globalData.get_static_url('common');
     var static_url = app.globalData.get_static_url('user');
@@ -212,7 +216,8 @@
             componentQuickNav,
             componentBadge,
             componentCopyright,
-            componentOnlineService
+            componentOnlineService,
+            componentThreeSphere
         },
 
         onLoad(params) {
